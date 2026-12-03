@@ -295,7 +295,7 @@ export default function TestimonialsSection({
         <div className="max-w-[1100px] w-full mx-auto mt-14 mb-10 px-2 flex justify-center">
           <div className="w-full bg-white border border-gray-300 rounded-[20px] p-2.5 sm:p-4 shadow-sm hover-lift-image">
             <Image
-              src="/images/30_cda-SEO-Img-n-1-.png"
+              src="/images/30_cda-SEO-Img-n-1.png"
               alt="Cardora Certified Safe, Insured and Guaranteed Services"
               width={1100}
               height={180}
