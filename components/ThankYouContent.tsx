@@ -7,6 +7,16 @@ import Footer from "@/components/Footer";
 import { SITE_CONFIG } from "@/lib/constants";
 import { getServiceInfo } from "@/lib/services";
 
+declare global {
+  interface Window {
+    gtag: (
+      command: "event",
+      eventName: "conversion",
+      parameters: { send_to: string },
+    ) => void;
+  }
+}
+
 export interface ThankYouContentProps {
   serviceName?: string;
   serviceSlug?: string;
@@ -17,6 +27,12 @@ export default function ThankYouContent({
   serviceSlug: initialSlug,
 }: ThankYouContentProps) {
   const serviceInfo = getServiceInfo(initialSlug || initialName);
+
+  React.useEffect(() => {
+    window.gtag("event", "conversion", {
+      send_to: "AW-18211485998/mOO_CJ3TkdkcEK7y9OtD",
+    });
+  }, []);
 
   const headline = serviceInfo?.headline || "THANK YOU FOR YOUR Inquiry!";
   const receivedText =
@@ -29,10 +45,10 @@ export default function ThankYouContent({
         <div className="max-w-[1400px] mx-auto flex items-center justify-center">
           <Link href="/" className="inline-block transition hover:opacity-95">
             <Image
-              src="/images/3_imgi_1_Cardora-n.png"
+              src="/images/brand/cardora-logo.png"
               alt={`${SITE_CONFIG.companyName} ${SITE_CONFIG.companyTagline}`}
-              width={200}
-              height={50}
+              width={2048}
+              height={683}
               priority
               className="h-auto w-40 sm:w-48 object-contain"
             />

@@ -44,6 +44,18 @@ export default function RootLayout({
       lang="en"
       className={`${anton.variable} ${lato.variable} ${poppins.variable}`}
     >
+      <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=GTM-MSXMTMGJ"
+        />
+        <script>
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'GTM-MSXMTMGJ');`}
+        </script>
+      </head>
       <body className="min-h-screen bg-white text-black antialiased font-lato">
         <ScrollToTop />
         {children}

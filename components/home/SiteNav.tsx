@@ -23,8 +23,8 @@ function Logo({ className }: { className: string }) {
       <Image
         src="/images/brand/cardora-logo.png"
         alt="Cardora, a Robinson Motor Company"
-        width={330}
-        height={138}
+        width={2048}
+        height={683}
         loading="eager"
         className={className}
       />
@@ -38,7 +38,7 @@ export default function SiteNav() {
       {/* Desktop */}
       <header className="fixed top-0 z-40 hidden w-full bg-white px-8 shadow-[0_2px_10px_rgba(0,0,0,0.05)] lg:block">
         <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-4 py-3">
-          <Logo className="h-auto w-[165px]" />
+          <Logo className="h-auto w-[165px] scale-140" />
 
           <nav aria-label="Services" className="flex items-center">
             {SERVICES.map((service) => (
@@ -75,7 +75,7 @@ export default function SiteNav() {
       {/* Mobile: contact links on top, then the six services in one row */}
       <header className="fixed left-0 top-0 z-40 w-full bg-[#f9f9f9] lg:hidden">
         <div className="flex h-[62px] items-center justify-between gap-2 border-b border-gray-200 px-3">
-          <Logo className="h-auto w-[112px] sm:w-[124px]" />
+          <Logo className="h-auto w-[112px] sm:w-[124px] scale-140" />
           <div className="flex items-center gap-2 sm:gap-3">
             <a
               href={PHONE_HREF}
