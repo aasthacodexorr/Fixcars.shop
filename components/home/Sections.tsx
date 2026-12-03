@@ -749,7 +749,7 @@ export function Contact() {
   );
 }
 const FOOT_HEADING =
-  "mb-5 mt-3 text-[18px] font-bold uppercase tracking-[1px] text-white";
+  "mb-5 text-[18px] font-bold uppercase tracking-[1px] text-white";
 const FOOT_LINK = "uppercase text-white hover:text-brand";
 
 export function SiteFooter() {
@@ -757,10 +757,12 @@ export function SiteFooter() {
     <footer className="bg-charcoal text-white">
       <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-start justify-start gap-10 px-5 pt-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-8 lg:px-8">
         <div className="flex items-start">
-          <img
-            src="/images/logoo.png"
-            alt="Cardora"
-            className="h-auto w-[225px] object-contain"
+          <Image
+            src="/images/brand/cardora-logo-white.png"
+            alt="Cardora, a Robinson Motor Company"
+            width={2048}
+            height={683}
+            className="h-auto sm:scale-140 sm:w-auto object-contain w-[225px] scale-140 -ml-4 sm:-ml-0"
           />
         </div>
         <div>
