@@ -762,7 +762,7 @@ export function SiteFooter() {
             alt="Cardora, a Robinson Motor Company"
             width={2048}
             height={683}
-            className="h-auto sm:scale-140 sm:w-auto object-contain w-[225px] scale-140 -ml-4 sm:-ml-0"
+            className="h-auto sm:scale-140 lg:-mt-4 -mt-0  sm:w-auto object-contain w-[225px] scale-140 -ml-4 sm:-ml-0"
           />
         </div>
         <div>
